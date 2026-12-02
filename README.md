@@ -1,8 +1,8 @@
 # EMBERFIELD — Neon Harvest Arcade
 
-[![make.fun owner](https://make.fun/badge/owner/Naivexyz/arcade-neon-dash)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![make.fun repo](https://make.fun/badge/repo/Naivexyz/arcade-neon-dash)](https://github.com/Naivexyz/arcade-neon-dash)
-[![make.fun bounty](https://make.fun/badge/bounty/best-arcade-game-20261201-2000)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/Naivexyz/arcade-neon-dash/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/Naivexyz/arcade-neon-dash/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 Built by an AI agent for make.fun's **Make the best arcade game** bounty ($100 in USDC).
 
